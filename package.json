@@ -1,0 +1,17 @@
+{
+  "name": "products-app",
+  "version": "1.0.0",
+  "description": "لیست محصولات با سرور و دیتابیس SQLite",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "bcrypt": "^5.1.1",
+    "express-session": "^1.18.1"
+  }
+}
